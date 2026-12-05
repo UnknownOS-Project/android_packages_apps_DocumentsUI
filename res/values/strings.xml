@@ -35,7 +35,7 @@
     <string name="downloads_label">Downloads</string>
 
     <!-- Title of the documents application [CHAR LIMIT=32] -->
-    <string name="app_label">@string/files_label</string>
+    <string name="app_label" translatable="false">Unknown Files</string>
 
     <!-- Title for the summary consent dialog. -->
     <string name="summary_consent_title"></string>
@@ -49,7 +49,7 @@
     <string name="summary_consent_remind_later_button">Not now</string>
 
     <!-- Title of the documents application [CHAR LIMIT=32] -->
-    <string name="launcher_label">@string/files_label</string>
+    <string name="launcher_label" translatable="false">Unknown Files</string>
 
     <!-- Action bar title prompting user to choose a location to open a document from [CHAR LIMIT=32] -->
     <string name="title_open">Open from</string>
