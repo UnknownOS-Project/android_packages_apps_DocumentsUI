@@ -35,6 +35,8 @@
     <string name="downloads_label">Downloads</string>
 
     <!-- Title of the documents application [CHAR LIMIT=32] -->
+    <!-- UnknownOS: own name, so no library or overlay translation replaces it -->
+    <string name="u_app_label" translatable="false">U Files</string>
     <string name="app_label" translatable="false">U Files</string>
 
     <!-- Title for the summary consent dialog. -->
@@ -49,6 +51,8 @@
     <string name="summary_consent_remind_later_button">Not now</string>
 
     <!-- Title of the documents application [CHAR LIMIT=32] -->
+    <!-- UnknownOS: own name, so no library or overlay translation replaces it -->
+    <string name="u_launcher_label" translatable="false">U Files</string>
     <string name="launcher_label" translatable="false">U Files</string>
 
     <!-- Action bar title prompting user to choose a location to open a document from [CHAR LIMIT=32] -->

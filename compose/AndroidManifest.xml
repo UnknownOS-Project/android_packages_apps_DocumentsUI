@@ -42,7 +42,7 @@
 
     <application
         android:name=".DocumentsUIApplication"
-        android:label="@string/app_label"
+        android:label="@string/u_app_label"
         android:supportsRtl="true"
         android:allowBackup="true"
         android:theme="@style/Theme.DocumentsUINoTitleBar">

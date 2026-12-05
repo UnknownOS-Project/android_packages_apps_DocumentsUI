@@ -108,7 +108,7 @@ public final class MenuManager extends com.android.documentsui.MenuManager {
     public void updateKeyboardShortcutsMenu(
             List<KeyboardShortcutGroup> data, IntFunction<String> stringSupplier) {
         KeyboardShortcutGroup group =
-                new KeyboardShortcutGroup(stringSupplier.apply(getRes(R.string.app_label)));
+                new KeyboardShortcutGroup(stringSupplier.apply(getRes(R.string.u_app_label)));
         group.addItem(
                 new KeyboardShortcutInfo(
                         stringSupplier.apply(getRes(R.string.menu_cut_to_clipboard)),

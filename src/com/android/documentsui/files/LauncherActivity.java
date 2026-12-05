@@ -100,7 +100,7 @@ public class LauncherActivity extends Activity {
     private void startTask() {
         Intent intent = createLaunchIntent(this);
 
-        intent.putExtra(TASK_LABEL_RES, getRes(R.string.launcher_label));
+        intent.putExtra(TASK_LABEL_RES, getRes(R.string.u_launcher_label));
         intent.putExtra(TASK_ICON_RES, getRes(R.drawable.launcher_icon));
 
         // Forward any flags from the original intent.

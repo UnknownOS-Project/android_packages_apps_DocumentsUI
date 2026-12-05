@@ -432,7 +432,7 @@ public class FilesActivity extends BaseActivity implements AbstractActionHandler
         Intent intent = getIntent();
         return (intent != null && intent.hasExtra(Intent.EXTRA_TITLE))
                 ? intent.getStringExtra(Intent.EXTRA_TITLE)
-                : getString(getRes(R.string.app_label));
+                : getString(getRes(R.string.u_app_label));
     }
 
     @Override

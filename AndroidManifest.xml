@@ -56,7 +56,7 @@
 
     <application
         android:name=".DocumentsApplication"
-        android:label="@string/app_label"
+        android:label="@string/u_app_label"
         android:icon="@mipmap/ic_launcher"
         android:supportsRtl="true"
         android:allowBackup="true"
@@ -155,7 +155,7 @@
 
         <activity
             android:name=".files.LauncherActivity"
-            android:label="@string/launcher_label"
+            android:label="@string/u_launcher_label"
             android:icon="@drawable/launcher_icon"
             android:taskAffinity=""
             android:theme="@android:style/Theme.NoDisplay">
@@ -172,7 +172,7 @@
         <activity-alias
             android:name=".LauncherActivity"
             android:targetActivity=".files.LauncherActivity"
-            android:label="@string/launcher_label"
+            android:label="@string/u_launcher_label"
             android:exported="true"
             android:resizeableActivity="true"
             android:taskAffinity=""

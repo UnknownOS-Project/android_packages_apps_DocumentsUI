@@ -489,7 +489,7 @@ public class PickActivity extends BaseActivity implements ActionHandler.Addons {
                     title = getResources().getString(R.string.title_save);
                 } else {
                     // If all else fails, just call it "Documents".
-                    title = getResources().getString(R.string.app_label);
+                    title = getResources().getString(R.string.u_app_label);
                 }
             }
         }

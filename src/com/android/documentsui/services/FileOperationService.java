@@ -203,7 +203,7 @@ public class FileOperationService extends Service implements Job.Listener {
             NotificationChannel channel =
                     new NotificationChannel(
                             NOTIFICATION_CHANNEL_ID,
-                            getString(getRes(R.string.app_label)),
+                            getString(getRes(R.string.u_app_label)),
                             NotificationManager.IMPORTANCE_LOW);
             notificationManager.createNotificationChannel(channel);
         }
